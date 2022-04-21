@@ -1,1 +1,0 @@
-![Organizador gráfico ](https://raw.githubusercontent.com/ProgOrientadaObjetos-P-AA2022/talle01-gilberthsolano/main/Taller01.png)
